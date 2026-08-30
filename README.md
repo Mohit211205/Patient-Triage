@@ -18,5 +18,8 @@ In overcrowded Emergency Departments (EDs), patients arrive under heavy surges. 
 
 ---
 
+## Project Link:
+  https://patienttriage-ai.ai.studio/
+
 ## 💡 The Solution: PatientTriage.ai
 **PatientTriage.ai** transforms emergency triage from a static arrival snapshot into an **active, continuous, explainable decision-support process**.
