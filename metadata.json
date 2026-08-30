@@ -1,0 +1,6 @@
+{
+  "name": "PatientTriage.ai",
+  "description": "AI-powered dynamic emergency triage copilot with real-time reassessment, explainable clinical risk factors, and Human-in-the-Loop decision support for Team GEEKEN (Accenture Innovation Challenge 2026).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
